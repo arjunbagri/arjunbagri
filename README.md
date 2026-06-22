@@ -1,2 +1,2 @@
 ## Hey there👋
-Building things to understand them.
+Building things to understand
